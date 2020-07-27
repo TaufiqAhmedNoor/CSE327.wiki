@@ -176,9 +176,9 @@ The first thing to keep in mind in the food delivery app is the news of the user
 
 ### **3. Requirements**
 
-    Requirements falls mainly under two category. The functional requirement is describing the behavior of the system as it relates to the system's functionality. The non-functional requirement elaborates a performance characteristic of the system. Typically non-functional requirements fall into areas such as: Accessibility. Capacity etc.
-
-
+Requirements falls mainly under two category.
+The functional requirement is describing the behavior of the system as it relates to the system's functionality.
+The non-functional requirement elaborates a performance characteristic of the system. 
 
 **3.1	Functional Requirements:**
 
