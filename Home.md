@@ -99,27 +99,36 @@ System characteristics:
 Server & Database administrator 
 For food delivery application we need a server for our database. Server main focus is Data management or resources management. Today’s most used server is Clint server model. A database server is a server which uses a database application that provides database services to other computer programs or to computers, as defined by the client server model. Database main objective is manage this applications data.
 
-Employee administrator:
+**Employee administrator:**
 
 For this administration employees need ID & pass so they can access to the database. If any employee do access in database system will recorded their activists and if they want to change their will be a confirmation or verification needed. So that the data base will not harmed at all. And all the information will encrypted so no one change it easily.
 Features for Customer:
 
 Sign up: New customers will create an account through it.  Which will allow you to login later with a password.  There will be an option to sign up using Google, Facebook, etc.
- Personal Profile: Once signed up, a profile will be created. You can login to the profile using only password and all history will be saved there.  Card information system can be kept for paying the bill.
+
+Personal Profile: Once signed up, a profile will be created. You can login to the profile using only password and all history will be saved there.  Card information system can be kept for paying the bill.
+
 Restaurant Search: Only those restaurants that are close to the consumer will be displayed in the app.  The customer will be able to see the menu of food by selecting the menu of the restaurant of his choice and order the food as per his choice.  There will be ideas about food prices, offers, etc .
+
 Order: This is the most important feature in this app.  Where consumers will be able to add and delete items of their choice.
+
 Payment: Once the item is selected, the payment option will appear and will be displayed on an investment screen.  If the consumer wants, he can make payment online or there will be cash on delivery system.
- Real-time tracking: Customers can see where their order is currently through real-time tracking.  When the order is being prepared, the location of the delivery man can be known through everything.
+
+Real-time tracking: Customers can see where their order is currently through real-time tracking.  When the order is being prepared, the location of the delivery man can be known through everything.
 
 Features for Restaurant:
 
+
 Content Management: Special offers and important information including food menu, ingredients, images and prices will be in the application.  Restaurant authorities can update them if they want. 
+
 Communication: You can pay if the restaurant authorities want or you can contact the customer directly.  This is very important to check if the delivery man is ready to pick up. 
 
 Features for Delivery man: 
 
 Signup /Login: Delivery Man needs to sign up.  Be able to login to the past.  You must submit the required documents when signing up.
+
 Order Receive: The delivery man can receive the order as per his requirement.  Basically, the delivery man can work independently whenever he wants.
+
 Payment: As soon as each order is delivered, a certain amount of payment will be credited to the Delivery Man's account.
 
 
