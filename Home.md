@@ -99,7 +99,7 @@ System characteristics:
 Server & Database administrator 
 For food delivery application we need a server for our database. Server main focus is Data management or resources management. Today’s most used server is Clint server model. A database server is a server which uses a database application that provides database services to other computer programs or to computers, as defined by the client server model. Database main objective is manage this applications data.
 
-**Employee administrator:**
+Employee administrator:
 
 For this administration employees need ID & pass so they can access to the database. If any employee do access in database system will recorded their activists and if they want to change their will be a confirmation or verification needed. So that the data base will not harmed at all. And all the information will encrypted so no one change it easily.
 Features for Customer:
