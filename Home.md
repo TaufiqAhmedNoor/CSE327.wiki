@@ -15,7 +15,7 @@ Section-7
 
 Submitted on – 27-07-20
 
-[SRS in PDF Format](https://github.com/TaufiqAhmedNoor/CSE327/blob/master/SRS.pdf)
+[SRS in PDF Format](https://github.com/TaufiqAhmedNoor/CSE327/blob/master/srs.pdf)
 
 [Overleaf Link](https://www.overleaf.com/4362413175qrfvgqmgkggy)
 
