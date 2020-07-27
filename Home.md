@@ -55,7 +55,7 @@ The Food Delivery App is a medium through which customers can choose the restaur
 Our goal is to making a web application for a company to spread good quality food among the buyers and the customer will get the food of their choice without any hassle at home.  In this case, using the app will benefit the company will increase employment by hiring a delivery man and increase the sales of restaurants.
 
 
-**1.5	Risk definition **
+**1.5	Risk definition**
 
 As we all know, no system is 100% safe. So, we need to be aware of any risky situation. The Potential risks this type of application may have are given bellow:
 1.	Overloading 
