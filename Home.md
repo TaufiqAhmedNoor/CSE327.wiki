@@ -1,4 +1,4 @@
-Welcome to the CSE327 wiki!
+[https://www.overleaf.com/4362413175qrfvgqmgkggy](https://www.overleaf.com/4362413175qrfvgqmgkggy)Welcome to the CSE327 wiki!
 Software Requirements Specification
 for
 Food Delivery System
@@ -23,12 +23,12 @@ Group Members:
 
 
 
-1.	Introduction
+### **1.	Introduction**
 
-1.1	Purpose
+**1.1	Purpose**
 
 The objective of this project is to allow the admin of any delivery company to find out and edit all the information of their client and delivery man. It allows the client to order their foods from nearby restaurants. And the delivery man will also be informed about their nearby orders as well as the restaurants will be notified as they need to prepare the food. 
-1.2	Intended Audience
+**1.2	Intended Audience**
 
 Any delivery company those who want to manage their clients’ record can use this project. But as we are making this project specifically for food delivery.
 There will be 3 intended user for this system:
@@ -36,7 +36,7 @@ There will be 3 intended user for this system:
 2.	Delivery man: As the delivery man will also be benefited by our system so they are also our audience. So the target audience are those who have a bicycle or bike and want to make some money doing food delivery. This will also help some of the unemployed people. 
 3.	Restaurants: Our intended restaurants will be all. But the new restaurants which are not getting enough customers or those who don’t have enough room for the customers to serve will be benefitted the most. Moreover, food sells will be more because of using out software.
 
-1.3	Intended Use
+### 1.3	Intended Use
 
 Without any management system, it is a tedious job for any organization to keep track of all the users information.
 
@@ -45,14 +45,14 @@ Without any management system, it is a tedious job for any organization to keep 
 
 
 
-1.4	Product scope
+**1.4	Product scope**
 
 The Food Delivery App is a medium through which customers can choose the restaurant of their choice and order specific food.  Potentially good quality restaurants will be connected through this and customers will order food as per their choice.
 
 Our goal is to making a web application for a company to spread good quality food among the buyers and the customer will get the food of their choice without any hassle at home.  In this case, using the app will benefit the company will increase employment by hiring a delivery man and increase the sales of restaurants.
 
 
-1.5	Risk definition 
+**1.5	Risk definition **
 
 As we all know, no system is 100% safe. So, we need to be aware of any risky situation. The Potential risks this type of application may have are given bellow:
 1.	Overloading 
@@ -74,9 +74,9 @@ But our App has ensured the minimal risk possible as we have:
 9.	Ensured that up-to-date and strong standard algorithms or ciphers are used
 10.	Disable caching for responses that contain sensitive data.
 
-2. Overall Description
+### **2. Overall Description**
 
-2.1 User Classes and Characteristics:
+**2.1 User Classes and Characteristics:**
 
 User Classes and Characteristics:
 
@@ -118,7 +118,7 @@ Order Receive: The delivery man can receive the order as per his requirement.  B
 Payment: As soon as each order is delivered, a certain amount of payment will be credited to the Delivery Man's account.
 
 
-2.2	User Needs:
+**2.2	User Needs:**
 
 The first thing to keep in mind in the food delivery app is the news of the user.  Customer satisfaction and the app must be thought to be very easy to run.  In addition, some more important things to look at -
 
@@ -131,7 +131,7 @@ The first thing to keep in mind in the food delivery app is the news of the user
 7.	Discount offer.
 8.	App will be user friendly and supported for any device.
 9.	App size will be small. 
-2.3	Operating Environment:
+**2.3	Operating Environment:**
 
 1.	Operating System: It can run on any modern OS with an internet connection because it’s a web application like Ubuntu, Linux Mint, Solus, Debian; Windows 7,8,10
 2. Hardware Platform: we are also planning to create mobile application on the road. Then it will work in Android using devices which has minimum memory requirement of 512 MB RAM
@@ -139,7 +139,7 @@ The first thing to keep in mind in the food delivery app is the news of the user
  
  
 
-2.4	Constraints:
+**2.4	Constraints:**
 
 1.	On the road if we end up making the mobile app, it may get tricky to integrate the mobiles database with the apps database so we have decided it would be wise to use rest API from the beginning.
 
@@ -152,7 +152,7 @@ The first thing to keep in mind in the food delivery app is the news of the user
 
 
 
-2.5	Assumption
+**2.5	Assumption**
 
 
 1.	We assume our users are from Bangladesh.
@@ -168,13 +168,13 @@ The first thing to keep in mind in the food delivery app is the news of the user
 
 
 
-3. Requirements
+### **3. Requirements**
 
     Requirements falls mainly under two category. The functional requirement is describing the behavior of the system as it relates to the system's functionality. The non-functional requirement elaborates a performance characteristic of the system. Typically non-functional requirements fall into areas such as: Accessibility. Capacity etc.
 
 
 
-3.1	Functional Requirements:
+**3.1	Functional Requirements:**
 
 Use case 1 add Restaurant:
 
@@ -378,7 +378,7 @@ User successfully added the payment system.
 Unsuccessful to add payment system in browser.
 
 
-3.2	Non-Functional Requirements:
+**3.2	Non-Functional Requirements:**
 
 This part requires to be extra careful on the small details of the project such as:
 
