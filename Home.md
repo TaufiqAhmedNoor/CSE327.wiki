@@ -31,6 +31,7 @@ Group Members:
 **1.1	Purpose**
 
 The objective of this project is to allow the admin of any delivery company to find out and edit all the information of their client and delivery man. It allows the client to order their foods from nearby restaurants. And the delivery man will also be informed about their nearby orders as well as the restaurants will be notified as they need to prepare the food. 
+
 **1.2	Intended Audience**
 
 Any delivery company those who want to manage their clients’ record can use this project. But as we are making this project specifically for food delivery.
@@ -39,7 +40,7 @@ There will be 3 intended user for this system:
 2.	Delivery man: As the delivery man will also be benefited by our system so they are also our audience. So the target audience are those who have a bicycle or bike and want to make some money doing food delivery. This will also help some of the unemployed people. 
 3.	Restaurants: Our intended restaurants will be all. But the new restaurants which are not getting enough customers or those who don’t have enough room for the customers to serve will be benefitted the most. Moreover, food sells will be more because of using out software.
 
-### 1.3	Intended Use
+**1.3	Intended Use**
 
 Without any management system, it is a tedious job for any organization to keep track of all the users information.
 
