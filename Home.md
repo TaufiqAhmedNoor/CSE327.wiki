@@ -45,6 +45,7 @@ There will be 3 intended user for this system:
 Without any management system, it is a tedious job for any organization to keep track of all the users information.
 
 •	In this project, Users can order food faster.
+
 •	The admin will be able to monitor the user information and can provide offers or discount to specific customers. 
 
 
