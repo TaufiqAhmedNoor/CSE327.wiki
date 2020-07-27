@@ -131,6 +131,8 @@ The first thing to keep in mind in the food delivery app is the news of the user
 7.	Discount offer.
 8.	App will be user friendly and supported for any device.
 9.	App size will be small. 
+
+
 **2.3	Operating Environment:**
 
 1.	Operating System: It can run on any modern OS with an internet connection because it’s a web application like Ubuntu, Linux Mint, Solus, Debian; Windows 7,8,10
