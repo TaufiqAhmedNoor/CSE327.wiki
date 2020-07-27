@@ -2,7 +2,7 @@
 
 Software Requirements Specification
 
-\t for
+<t> for
 
 Food Delivery System
 
