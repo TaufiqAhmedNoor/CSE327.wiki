@@ -401,6 +401,31 @@ User successfully added the payment system.
 
 Unsuccessful to add payment system in browser.
 
+Use case 8 search Food:
+
+Actor: User
+
+Scenario:
+
+User can search food. If not available then ‘not found’.
+
+Exception:
+
+Page not found
+
+No database connection
+
+Precondition:
+
+user must be accessed the URL from the browser.
+
+Post Condition:
+
+Found
+
+Not found
+
+
 
 **3.2	Non-Functional Requirements:**
 
