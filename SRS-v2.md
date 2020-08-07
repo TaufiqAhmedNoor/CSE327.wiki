@@ -172,7 +172,7 @@ So that, other people can also place order by viewing the review.
 
 
 
-**### # 3.2	Non-Functional Requirements:**
+**3.2	Non-Functional Requirements:**
 
 This part requires to be extra careful on the small details of the project such as:
 
