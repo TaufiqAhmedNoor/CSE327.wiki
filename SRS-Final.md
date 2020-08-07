@@ -12,7 +12,7 @@ Section-7
 
 Submitted on – 27-07-20
 
-[SRS in PDF Format](https://github.com/TaufiqAhmedNoor/CSE327/blob/master/srs.pdf)
+[SRS in PDF Format](https://github.com/TaufiqAhmedNoor/CSE327/blob/master/SRS.pdf)
 
 [Overleaf Link](https://www.overleaf.com/4362413175qrfvgqmgkggy)
 
@@ -201,7 +201,9 @@ The non-functional requirement elaborates a performance characteristic of the sy
 
 **Food Search:**
 
-As a user I want to a filtration system. 
+As a user 
+
+I want to a filtration system. 
 
 So that this system save our time.
 
@@ -217,7 +219,9 @@ So that this system save our time.
 
 **Add to cart:**
 
-As a user I want to a system where I can cart whatever I like.
+As a user 
+
+I want to a system where I can cart whatever I like.
 
 So that, I can order multiple food at same time
 
@@ -236,7 +240,9 @@ So that, I can order multiple food at same time
 
 **Payment:**
 
-As a user I want a safe payment system. 
+As a user 
+
+I want a safe payment system. 
 
 So our bank detail or other payment methods will be secured all time.
 
@@ -254,7 +260,9 @@ So our bank detail or other payment methods will be secured all time.
 
 **Wallet:**
 
-As a user I want wallet system.
+As a user 
+
+I want wallet system.
 
 So that, we can pay for our food easily.
 
@@ -270,7 +278,9 @@ So that, we can pay for our food easily.
 
 **Get discount:**
 
-As a user I want to get some discount or offer. 
+As a user 
+
+I want to get some discount or offer. 
 
 So that I can always attractive in this application and buy more food.
 
@@ -286,7 +296,9 @@ So that I can always attractive in this application and buy more food.
 
 **Order placement:**
 
-As a user I want to place an order.
+As a user 
+
+I want to place an order.
 
 So that, I can have my food.
 
@@ -304,7 +316,9 @@ So that, I can have my food.
 
 **Auto tracking:**
 
-As a user I want an auto tracking system. 
+As a user 
+
+I want an auto tracking system. 
 
 So that, my place will be auto update all time no matter where I am.
 
@@ -342,7 +356,9 @@ So that, I can use may free time and earn money
 
 **Food Review:**
 
-As a user, I want to review my food. So the restaurant will be aware to serve good food with good quantity. 
+As a user 
+
+I want to review my food. So the restaurant will be aware to serve good food with good quantity. 
 
 So that, other people can also place order by viewing the review.   
 
