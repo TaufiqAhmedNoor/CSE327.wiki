@@ -1,8 +1,4 @@
 
-Welcome to the CSE327 wiki!
-
-
-
 Software Requirements Specification
 
 <t> for
@@ -192,8 +188,6 @@ The first thing to keep in mind in the food delivery app is the news of the user
  
 
 
-
-Welcome
 
 
 
