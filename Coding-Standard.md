@@ -66,12 +66,6 @@ There are numerous ways to input values for properties. Follow the guidelines be
 •	Do not pad parentheses with spaces.
 •	Always end in a semicolon.
 •	Use double quotes rather than single quotes, and only when needed, such as when a font name has a space or for the values of the content property.
-•	Font weights should be defined using numeric values (e.g. 400 instead of normal, 700 rather than bold).
-•	0 values should not have units unless necessary, such as with transition-duration.
-•	Line height should also be unit-less, unless necessary to be defined as a specific pixel value. This is more than just a style convention, but is worth mentioning here. More information: http://meyerweb.com/eric/thoughts/2006/02/08/unitless-line-heights/
-•	Use a leading zero for decimal values, including in rgba().
-•	Multiple comma-separated values for one property should be separated by either a space or a newline. For better readability newlines should be used for lengthier multi-part values such as those for shorthand properties like box-shadow and text-shadow, including before the first value. Values should then be indented one level in from the property.
-•	Lists of values within a value, like within rgba(), should be separated by a space.
 
 	2.5. Commenting 
  
@@ -79,14 +73,6 @@ There are numerous ways to input values for properties. Follow the guidelines be
 •	A table of contents should be utilized for longer stylesheets, especially those that are highly sectioned. Using an index number (1.0, 1.1, 2.0, etc.) aids in searching and jumping to a location.
 •	Comments should be formatted much as PHPDoc is. The CSSDoc standard is not necessarily widely accepted or used but some aspects of it may be adopted over time. Section/subsection headers should have newlines before and after. Inline comments should not have empty newlines separating the comment from the item to which it relates.
 
-	2.6. Best Practices  
-
-Stylesheets tend to get long in length. Focus slowly gets lost whilst intended goals start repeating and overlapping. Writing smart code from the outset helps us retain the overview whilst remaining flexible throughout change.
-•	If you are attempting to fix an issue, attempt to remove code before adding more.
-•	Magic Numbers are unlucky. These are numbers that are used as quick fixes on a one-off basis. Example: .box { margin-top: 37px }.
-•	DOM will change over time, target the element you want to use as opposed to “finding it” through its parents. Example: Use .highlight on the element as opposed to .highlight a (where the selector is on the parent)
-•	Know when to use the height property. It should be used when you are including outside elements (such as images). Otherwise use line-height for more flexibility.
-•	Do not restate default property & value combinations (for instance display: block; on block-level elements).
 
 3. Javascript Standard:
 *----------------------------*
@@ -104,19 +90,7 @@ These rules encourage liberal spacing for improved developer readability. The mi
 •	Indentation with tabs.
 •	No whitespace at the end of line or on blank lines.
 •	Lines should usually be no longer than 80 characters, and should not exceed 100 (counting tabs as 4 spaces). This is a “soft” rule, but long lines generally indicate unreadable or disorganized code.
-•	if/else/for/while/try blocks should always use braces, and always go on multiple lines.
 •	Unary special-character operators (e.g., ++, --) must not have space next to their operand.
-•	Any , and ; must not have preceding space.
-•	Any ; used as a statement terminator must be at the end of the line.
-•	Any : after a property name in an object definition must not have preceding space.
-•	The ? and : in a ternary conditional must have space on both sides.
-•	No filler spaces in empty constructs (e.g., {}, [], fn()).
-•	There should be a new line at the end of each file.
-•	Any ! negation operator should have a following space.*
-•	All function bodies are indented by one tab, even if the entire file is wrapped in a closure.*
-•	Spaces may align code within documentation blocks or within a line, but only tabs should be used at the start of a line.*
-*: The WordPress JavaScript standards prefer slightly broader whitespace rules than the jQuery style guide. These deviations are for consistency between the PHP and JavaScript files in the WordPress codebase.
-Whitespace can easily accumulate at the end of a line – avoid this, as trailing whitespace is caught as an error in JSHint. One way to catch whitespace buildup is enabling visible whitespace characters within your text editor.
 
 	3.3. Objects  
 
@@ -135,9 +109,12 @@ Tabs should be used for indentation. Even if the entire file is contained in a c
 	3.5. Blocks and Curly Braces  
 
 if, else, for, while, and try blocks should always use braces, and always go on multiple lines. The opening brace should be on the same line as the function definition, the conditional, or the loop. The closing brace should be on the line directly following the last statement of the block.
-Declaring Variables With var #Declaring Variables With var
+Declaring Variables With var 
+
+        3.6.Declaring Variables With var
+
 Each function should begin with a single comma-delimited var statement that declares any local variables necessary. If a function does not declare a variable using var, that variable can leak into an outer scope (which is frequently the global scope, a worst-case scenario), and can unwittingly refer to and modify that data.
-Assignments within the var statement should be listed on individual lines, while declarations can be grouped on a single line. Any additional lines should be indented with an additional tab. Objects and functions that occupy more than a handful of lines should be assigned outside of the var statement, to avoid over-indentation.
+
 
          3.6. Comments
 
@@ -146,16 +123,17 @@ Comments come before the code to which they refer, and should always be preceded
 	3.7. Equality  
 
 Strict equality checks (===) must be used in favor of abstract equality checks (==).
-Switch Statements #Switch Statements
+
+        3.8. Switch Statements 
 The usage of switch statements is generally discouraged, but can be useful when there are a large number of cases – especially when multiple cases can be handled by the same block, or fall-through logic (the default case) can be leveraged.
 When using switch statements:
 •	Use a break for each case other than default. When allowing statements to “fall through,” note that explicitly.
 •	Indent case statements one tab within the switch.
 
-	3.8. Arrays  
+	3.9. Arrays  
 
 Creating arrays in JavaScript should be done using the shorthand [] constructor rather than the new Array() notation.
 
-	3.9. JSHint  
+	3.10. JSHint  
 
 JSHint is an automated code quality tool, designed to catch errors in your JavaScript code. JSHint is used in WordPress development to quickly verify that a patch has not introduced any logic or syntax errors to the front-end.
