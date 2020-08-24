@@ -1,1 +1,1 @@
-[https://github.com/TaufiqAhmedNoor/CSE327/CamScanner 08-24-2020 14.53.22.pdf](https://github.com/TaufiqAhmedNoor/CSE327/CamScanner 08-24-2020 14.53.22.pdf)
+[https://github.com/TaufiqAhmedNoor/CSE327/blob/master/CamScanner%2008-24-2020%2014.53.22.pdf](https://github.com/TaufiqAhmedNoor/CSE327/blob/master/CamScanner%2008-24-2020%2014.53.22.pdf)
