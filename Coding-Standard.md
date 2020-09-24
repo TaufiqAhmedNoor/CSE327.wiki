@@ -1,8 +1,8 @@
-Programming standard: 
+## # Programming standard: 
 
 First we need to know what programming standard is.  Programming standards are an important feature of software development.  One needs to ensure a coding standard specifying different programming language methods and different processes for a particular programming language.  Which all team members have to abide by while working on the project.  This will keep the program code the same and it will look like it was created by a single developer in a single session.
 
-Coding standard we should follow:
+# Coding standard we should follow:
 
 • The code should be easy to be read by every team members.
 
@@ -18,8 +18,8 @@ Coding standard we should follow:
 
 • Follow a specific method for commenting on the work. The language functions which are complex or the structure which is difficult to be comprehended should be avoided.
 
-1. HTML Standard:
-*----------------*
+## 1. HTML Standard:
+
 
 
  	 1.1. Declare document type
@@ -31,7 +31,7 @@ Example:
 <!DOCTYPE html>
 
 	
-   1.2. Validation
+        1.2. Validation
 
 HTML pages should be verified against the W3C validator to ensure that the markup is well formed. This in and of itself is not directly indicative of good code, but it helps to weed out problems that are able to be tested via automation. It is no substitute for manual code review. (For other validators, see HTML Validation in the Codex.)
 
@@ -110,16 +110,18 @@ Not to do:
 	1.7. For listing
 
 Example:
+!!
 <ul>
   <li>London</li>
   <li>Paris</li>
   <li>Tokyo</li>
 </ul>
 
+
 	1.8. For making table
 
 Example:
-
+!!
 <table>
   <tr>
     <th>Name</th>
@@ -537,3 +539,8 @@ if ( condition ) {
     defaultaction();
 
 }
+
+***
+
+***
+``
