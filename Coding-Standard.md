@@ -1,8 +1,6 @@
-## # Programming standard: 
-
 First we need to know what programming standard is.  Programming standards are an important feature of software development.  One needs to ensure a coding standard specifying different programming language methods and different processes for a particular programming language.  Which all team members have to abide by while working on the project.  This will keep the program code the same and it will look like it was created by a single developer in a single session.
 
-# Coding standard we should follow:
+## Coding standard we should follow:
 
 • The code should be easy to be read by every team members.
 
@@ -110,18 +108,20 @@ Not to do:
 	1.7. For listing
 
 Example:
-!!
+
+<!-- 
 <ul>
   <li>London</li>
   <li>Paris</li>
   <li>Tokyo</li>
 </ul>
-
+-->
 
 	1.8. For making table
 
 Example:
-!!
+
+<!-- 
 <table>
   <tr>
     <th>Name</th>
@@ -136,8 +136,10 @@ Example:
     <td>Description of B</td>
   </tr>
 </table>
+-->
 
 	1.9. Use Comments
+
 By using comments everyone can understand the code easily and it will be easy to find out part by part.
 
 Example:
@@ -158,13 +160,13 @@ Example:
 
 
 
-2. CSS Standard:
-*----------------*
+## 2. CSS Standard:
+
 
             2.1. Structure
   
 1. Use tabs, not spaces, to indent each property.
-2.	Add two blank lines between sections and one blank line between blocks in a section.
+2. Add two blank lines between sections and one blank line between blocks in a section.
 3. Each selector should be on its own line, ending in either a comma or an opening curly brace. Property-value pairs should be on their own line, with one tab of indentation and an ending semicolon. The closing brace should be flush left, using the same level of indentation as the opening selector.
 
 Example:
@@ -198,10 +200,11 @@ Not to do:
 
 	2.2. Properties  
 
-1. 	Properties should be followed by a colon and a space.
-2.	All properties and values should be lowercase, except for font names and vendor-specific properties.
-3. 	Use hex code for colors, or rgba() if opacity is needed. Avoid RGB format and uppercase, and shorten values when possible: #fff instead of #FFFFFF.
+1. Properties should be followed by a colon and a space.
+2. All properties and values should be lowercase, except for font names and vendor-specific properties.
+3. Use hex code for colors, or rgba() if opacity is needed. Avoid RGB format and uppercase, and shorten values when possible: #fff instead of #FFFFFF.
 4. Use shorthand (except when overriding styles) for background, border, font, list-style, margin, and padding values as much as possible. (For a shorthand reference, see CSS Shorthand.)
+Example:
 
 .selector-1 {
 
@@ -215,7 +218,7 @@ Not to do:
 
 }
 
-Incorrect:
+Not to do:
 
 .selector-1 {
 
@@ -228,7 +231,6 @@ Incorrect:
     margin: 0;
 
 }
-
 
 
 	2.3. Values  
@@ -314,8 +316,8 @@ Example:
     margin: 0;
  
 
-3. Javascript Standard:
-*-----------------------*
+## 3. Javascript Standard:
+
 
 	
 
@@ -400,12 +402,12 @@ $( 'p' ).doSomething();
 
 Strict equality checks (===) must be used in favor of abstract equality checks (==).
 
-String: typeof object === 'string'
-Number: typeof object === 'number'
-Boolean: typeof object === 'boolean'
-Object: typeof object === 'object
-null: object === null
-null or undefined: object == null
+* String: typeof object === 'string'
+* Number: typeof object === 'number'
+* Boolean: typeof object === 'boolean'
+* Object: typeof object === 'object
+* null: object === null
+* null or undefined: object == null
 
     3.6. String
 
@@ -457,8 +459,8 @@ var myArray = [];
 
 
 
-4. Php standards
-*----------------*
+## 4. Php standards
+
 
 	4.1. Opening and Closing PHP Tags 
 
@@ -540,7 +542,3 @@ if ( condition ) {
 
 }
 
-***
-
-***
-``
